@@ -1,0 +1,28 @@
+C:\Users\mmars\Documents\Informatyka\Nowy folder\Zad2\bin\Debug\net10.0\Zad2.exe
+C:\Users\mmars\Documents\Informatyka\Nowy folder\Zad2\bin\Debug\net10.0\Zad2.deps.json
+C:\Users\mmars\Documents\Informatyka\Nowy folder\Zad2\bin\Debug\net10.0\Zad2.runtimeconfig.json
+C:\Users\mmars\Documents\Informatyka\Nowy folder\Zad2\bin\Debug\net10.0\Zad2.dll
+C:\Users\mmars\Documents\Informatyka\Nowy folder\Zad2\bin\Debug\net10.0\Zad2.pdb
+C:\Users\mmars\Documents\Informatyka\Nowy folder\Zad2\obj\Debug\net10.0\Zad2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mmars\Documents\Informatyka\Nowy folder\Zad2\obj\Debug\net10.0\Zad2.AssemblyInfoInputs.cache
+C:\Users\mmars\Documents\Informatyka\Nowy folder\Zad2\obj\Debug\net10.0\Zad2.AssemblyInfo.cs
+C:\Users\mmars\Documents\Informatyka\Nowy folder\Zad2\obj\Debug\net10.0\Zad2.csproj.CoreCompileInputs.cache
+C:\Users\mmars\Documents\Informatyka\Nowy folder\Zad2\obj\Debug\net10.0\Zad2.dll
+C:\Users\mmars\Documents\Informatyka\Nowy folder\Zad2\obj\Debug\net10.0\refint\Zad2.dll
+C:\Users\mmars\Documents\Informatyka\Nowy folder\Zad2\obj\Debug\net10.0\Zad2.pdb
+C:\Users\mmars\Documents\Informatyka\Nowy folder\Zad2\obj\Debug\net10.0\Zad2.genruntimeconfig.cache
+C:\Users\mmars\Documents\Informatyka\Nowy folder\Zad2\obj\Debug\net10.0\ref\Zad2.dll
+C:\Users\mmars\Documents\Informatyka\pprg-lab4-cwiczenia\Zad2\bin\Debug\net10.0\Zad2.exe
+C:\Users\mmars\Documents\Informatyka\pprg-lab4-cwiczenia\Zad2\bin\Debug\net10.0\Zad2.deps.json
+C:\Users\mmars\Documents\Informatyka\pprg-lab4-cwiczenia\Zad2\bin\Debug\net10.0\Zad2.runtimeconfig.json
+C:\Users\mmars\Documents\Informatyka\pprg-lab4-cwiczenia\Zad2\bin\Debug\net10.0\Zad2.dll
+C:\Users\mmars\Documents\Informatyka\pprg-lab4-cwiczenia\Zad2\bin\Debug\net10.0\Zad2.pdb
+C:\Users\mmars\Documents\Informatyka\pprg-lab4-cwiczenia\Zad2\obj\Debug\net10.0\Zad2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mmars\Documents\Informatyka\pprg-lab4-cwiczenia\Zad2\obj\Debug\net10.0\Zad2.AssemblyInfoInputs.cache
+C:\Users\mmars\Documents\Informatyka\pprg-lab4-cwiczenia\Zad2\obj\Debug\net10.0\Zad2.AssemblyInfo.cs
+C:\Users\mmars\Documents\Informatyka\pprg-lab4-cwiczenia\Zad2\obj\Debug\net10.0\Zad2.csproj.CoreCompileInputs.cache
+C:\Users\mmars\Documents\Informatyka\pprg-lab4-cwiczenia\Zad2\obj\Debug\net10.0\Zad2.dll
+C:\Users\mmars\Documents\Informatyka\pprg-lab4-cwiczenia\Zad2\obj\Debug\net10.0\refint\Zad2.dll
+C:\Users\mmars\Documents\Informatyka\pprg-lab4-cwiczenia\Zad2\obj\Debug\net10.0\Zad2.pdb
+C:\Users\mmars\Documents\Informatyka\pprg-lab4-cwiczenia\Zad2\obj\Debug\net10.0\Zad2.genruntimeconfig.cache
+C:\Users\mmars\Documents\Informatyka\pprg-lab4-cwiczenia\Zad2\obj\Debug\net10.0\ref\Zad2.dll
